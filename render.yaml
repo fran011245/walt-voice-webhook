@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: walt-voice-webhook
+    runtime: python
+    plan: free
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "python scripts/walt_api_server.py --port $PORT"
+    envVars:
+      - key: ELEVENLABS_API_KEY
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: MOONSHOT_API_KEY
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+    autoDeploy: true

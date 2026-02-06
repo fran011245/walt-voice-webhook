@@ -1,0 +1,5 @@
+{
+  "service": "walt-voice-webhook",
+  "version": "1.0.0",
+  "description": "Webhook para recibir notas de voz de Telegram y transcribir con ElevenLabs"
+}
